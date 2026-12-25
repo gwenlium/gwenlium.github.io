@@ -220,6 +220,12 @@
       "width": 900,
       "height": 1600
     },
+    "/media/lyn-bow-and-scythe-preview-bb09299dc323c0d049e5d348532204cb.webp": {
+      "sha256": "5560f8b4f03718b5395f875fbf26983472e16b1f934e38e474747e1cc8f6c6bc",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
     "/media/lyn-front-preview-6a955fa64a01e2b5356bc0b62a5212ca.webp": {
       "sha256": "1c34f5e0cdc976088d7414ac912a08a75d01495b7740768bc0be1b28d80caf79",
       "kind": "image",
@@ -238,11 +244,83 @@
       "width": 1600,
       "height": 1600
     },
+    "/media/lyn-signal-bow-portrait-preview-9dbd74a286e78fd741b43b901b0a7ee6.webp": {
+      "sha256": "4c383422285b832590759b3b36d84135a6837bc2b48513dd62ee43f05193bac7",
+      "kind": "image",
+      "width": 1600,
+      "height": 900
+    },
+    "/media/lyn-signal-bow-preview-9a20b2d9fbc5a63f69891de8fd83f667.webp": {
+      "sha256": "d5d914e29a9987094f23605a9ba12f4d5bdeabb1896db14c5900d8c0fee0612b",
+      "kind": "image",
+      "width": 1600,
+      "height": 900
+    },
+    "/media/lyn-waveform-scythe-portrait-preview-063f2d8052b569839bbc2557e2d3612d.webp": {
+      "sha256": "5c6c5c8e2cbd1ef7b8df3d4d3364afd2f1767876c1c1fd29565950aeeb8286fe",
+      "kind": "image",
+      "width": 1600,
+      "height": 900
+    },
+    "/media/lyn-waveform-scythe-preview-fe6497b1333c148fb76e7dc7263b121a.webp": {
+      "sha256": "9f646a3579ebe2b80b82d41556a57aa59fde75b12437cd72ac48900a380203ca",
+      "kind": "image",
+      "width": 1600,
+      "height": 900
+    },
     "/media/p1001239-preview-ba4618c3d9a1f1876723a7b9d7d9632b.webp": {
       "sha256": "ba4618c3d9a1f1876723a7b9d7d9632bc0f062884d589ce27bbc8f8785425199",
       "kind": "image",
       "width": 1600,
       "height": 1067
+    },
+    "/media/pixi-flying-preview-f3b93397b8a1589252871b7a67ddb1a7.mp4": {
+      "sha256": "201c450ddf5d9a8294dcde14d03fbb2fbafb4f7780f2516016906801d558efb3",
+      "kind": "video",
+      "width": 1280,
+      "height": 532,
+      "duration": 8.384,
+      "poster": "/media/pixi-flying-still-preview-9ebe59b881b01d8bcf155e68a6409e61.webp"
+    },
+    "/media/pixi-flying-still-preview-9ebe59b881b01d8bcf155e68a6409e61.webp": {
+      "sha256": "e488172a2c2c64674899e39e7b4084ebb5ea6d0ebf4cbf3e24578bb11b0343aa",
+      "kind": "image",
+      "width": 1600,
+      "height": 666
+    },
+    "/media/pixi-on-lyns-head-preview-bea140115b870e5b854101d98ab118d0.webp": {
+      "sha256": "e736066aaa5c4242c61e580b7c66d5d2955131f203a81d6f57b221b20cb623d6",
+      "kind": "image",
+      "width": 1600,
+      "height": 900
+    },
+    "/media/pixi-sitting-preview-72df90673cdc5197ea999591d8513383.mp4": {
+      "sha256": "4d8ca821b85f7ebceb20ffb519891d8b9c03bfd4a0015277a90c846bd3dc4f5f",
+      "kind": "video",
+      "width": 1280,
+      "height": 532,
+      "duration": 8.3,
+      "poster": "/media/pixi-sitting-still-preview-4175cc7bf7017c84f0a6b13264ed3487.webp"
+    },
+    "/media/pixi-sitting-still-preview-4175cc7bf7017c84f0a6b13264ed3487.webp": {
+      "sha256": "64910c47be83dc374eca4494911e5ba0bf66d5a794c16ba6905aab428332c495",
+      "kind": "image",
+      "width": 1600,
+      "height": 666
+    },
+    "/media/pixi-talk-preview-81d52d306a0fee2f0b3b20d2f63bced5.mp4": {
+      "sha256": "760b33868408dc78d1074187dc27fb3b6ddbe3c74a8dc9cabc020137271acbf6",
+      "kind": "video",
+      "width": 1280,
+      "height": 532,
+      "duration": 5.4,
+      "poster": "/media/pixi-talk-still-preview-fd50050d6def971a0c0f401233f0e4c1.webp"
+    },
+    "/media/pixi-talk-still-preview-fd50050d6def971a0c0f401233f0e4c1.webp": {
+      "sha256": "40651aa52d5fe8a8b8f3b014feee4c69553d444c366dc10657f0e951e317aca7",
+      "kind": "image",
+      "width": 1600,
+      "height": 666
     },
     "/media/proto-recompute-preview-380740e424d86df73096a30fd6ba8cde.webp": {
       "sha256": "f96994d71b996e609f4fe6eef22f57962c261a051a2b8dacf062d82215f4bee4",
@@ -340,6 +418,40 @@
       "width": 1280,
       "height": 2274
     },
+    "/media/relay-basin-arrival-preview-f05f03410bc4f55ea0a0f73167241a29.mp4": {
+      "sha256": "10b50dfc40aa6d2db543d42da502e3b14ac161dfad8a721460dbfe48d6a084b6",
+      "kind": "video",
+      "width": 1280,
+      "height": 532,
+      "duration": 9.583333,
+      "poster": "/media/relay-basin-arrival-still-preview-2f4611b363e977a819924a56a7652afc.webp"
+    },
+    "/media/relay-basin-arrival-still-preview-2f4611b363e977a819924a56a7652afc.webp": {
+      "sha256": "1df74788eb5438976df0b49af8ddb0659ee2d8acb03724f17bb2d35fcea94cf9",
+      "kind": "image",
+      "width": 1600,
+      "height": 666
+    },
+    "/media/relay-basin-climb-preview-58bc1985236eb3cac3dcbbfc60d7d30b.mp4": {
+      "sha256": "6d6ce71feb456a6b35daf3e1fe7db91b6777b0e350ca754a6a6bf2f41887b46e",
+      "kind": "video",
+      "width": 1280,
+      "height": 532,
+      "duration": 15.1,
+      "poster": "/media/relay-basin-climb-still-preview-326ec0f8f90af924fa3ce10b739af774.webp"
+    },
+    "/media/relay-basin-climb-still-preview-326ec0f8f90af924fa3ce10b739af774.webp": {
+      "sha256": "d2aabc0b1582502941f17c0dbc53be454be966fef21f7578dc69114fc2187646",
+      "kind": "image",
+      "width": 1600,
+      "height": 666
+    },
+    "/media/relay-basin-preview-2dfbd3f0ec3437b4cb9a371d9ecfbc3e.webp": {
+      "sha256": "02a3dc0a02d61ecfe848360dad2170de2bb7cd4bdee2411f1c1f9212afe19f59",
+      "kind": "image",
+      "width": 1600,
+      "height": 900
+    },
     "/media/riff2-1-preview-9633c3cab905532bd0044bcb767f8de5.mp4": {
       "sha256": "9633c3cab905532bd0044bcb767f8de5a10dadd597fba5015f08458437be7d62",
       "kind": "video",
@@ -353,6 +465,92 @@
       "kind": "image",
       "width": 1280,
       "height": 2274
+    },
+    "/media/signal-bow-close-up-preview-11a065ecc18f8d3e4429a12b7d12078c.webp": {
+      "sha256": "22fbbcba4a5417bc0afc7c233d75a24de6b8b0d3979748e52a41bd36c8af7075",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
+    "/media/signal-bow-front-preview-60adb824a9b3c3ac1cdce63676995691.webp": {
+      "sha256": "c8d9ce1bcd783f22f675073ff0be6f8a1406a542890adc78bb27f50ad06d0262",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
+    "/media/signal-bow-model-preview-6fed30950819c3da4e103e10d46f46f7.webp": {
+      "sha256": "04620036d1bb570f682ef190a5f9045bdbd67743e94d568f487d96ad2af4ac6e",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
+    "/media/signal-bow-perspective-preview-4bd4d04a3b6c40261a82fb20482a1c08.webp": {
+      "sha256": "ee285b5f1619ba61dd4c3b10ede17e9e297431f9c2b191fbb5200557839977a8",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
+    "/media/signal-bow-run-preview-6f4c23c5d2e9160ceacb9424cae5db83.mp4": {
+      "sha256": "03d1cba17871c528e324d9ec8543db87753f7507b5318b895739ded0571df02d",
+      "kind": "video",
+      "width": 1280,
+      "height": 532,
+      "duration": 7.8,
+      "poster": "/media/signal-bow-run-still-preview-9d558812454d1263fd7261b0be2664a2.webp"
+    },
+    "/media/signal-bow-run-still-preview-9d558812454d1263fd7261b0be2664a2.webp": {
+      "sha256": "df3ab7f503be9a35859ca10193938378806e90ec668d72553d9cb2e45c4bdebc",
+      "kind": "image",
+      "width": 1600,
+      "height": 666
+    },
+    "/media/signal-bow-side-preview-f7a7c021865928bdde2b59a2c32d57bd.webp": {
+      "sha256": "440e9ea8819361b704c623736082d28881c8a4f81b6e991df5d7c236b62e90bb",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
+    "/media/stream-dance-bar-preview-bf17d0e752c58cfa4b1406895baca0e5.mp4": {
+      "sha256": "bbd90f3f33c9cb7b33e95e219bfa8143b7e0f36b7b70090235263a0b29d09a37",
+      "kind": "video",
+      "width": 1280,
+      "height": 532,
+      "duration": 4.783333,
+      "poster": "/media/stream-dance-bar-still-preview-c6006c2370a89cf27a4d3ebf9a424d0a.webp"
+    },
+    "/media/stream-dance-bar-still-preview-c6006c2370a89cf27a4d3ebf9a424d0a.webp": {
+      "sha256": "1c4623af8d3dd9c51255fb8dfc31643fb99a8ed825498535e68f99e45a2422dd",
+      "kind": "image",
+      "width": 1600,
+      "height": 666
+    },
+    "/media/stream-dance-poles-preview-1468e1c443b2688b327567ea32671417.mp4": {
+      "sha256": "84cc6739aed3cdca93e6b9fc8b623ad240ab00ddb8bffc45fd23f6cd31d98362",
+      "kind": "video",
+      "width": 1280,
+      "height": 532,
+      "duration": 7.893333,
+      "poster": "/media/stream-dance-poles-still-preview-cf8169331384a1cee0cf40398438cb17.webp"
+    },
+    "/media/stream-dance-poles-still-preview-cf8169331384a1cee0cf40398438cb17.webp": {
+      "sha256": "b059a65f0a9e68acf021b7b43576dc5c08fc7922570c0fb7ef2cbbb76e5e6fbb",
+      "kind": "image",
+      "width": 1600,
+      "height": 666
+    },
+    "/media/stream-link-preview-a26f6829445c351d3c367540d7148113.mp4": {
+      "sha256": "fb26f3823bb54596bb38110ddfa45f4d74dfbb3965afaccef9147417d66b8dd7",
+      "kind": "video",
+      "width": 1280,
+      "height": 532,
+      "duration": 7.189333,
+      "poster": "/media/stream-link-still-preview-a9664b89a432a3b393f52d80411abc78.webp"
+    },
+    "/media/stream-link-still-preview-a9664b89a432a3b393f52d80411abc78.webp": {
+      "sha256": "617b789520d8d99f282df524e3255e733ed1f6def42d40eef95a7cbb2a2e6d47",
+      "kind": "image",
+      "width": 1600,
+      "height": 666
     },
     "/media/ui-close-preview-118db8c6fb2f8447298b044e352b6186.mp3": {
       "sha256": "aa1a959af9188513d6904404ae3f9bb95a5d62fdea2746957bf8c714434b3765",
@@ -420,6 +618,78 @@
       "kind": "image",
       "width": 642,
       "height": 1144
+    },
+    "/media/wall-run-preview-45028e5fcf0cc300fb242d5ffa26c41e.mp4": {
+      "sha256": "0041ba991e10219598b25d1cf6167d8c053047fae62df9aa0dc41ef73fd5c290",
+      "kind": "video",
+      "width": 1280,
+      "height": 532,
+      "duration": 4.693333,
+      "poster": "/media/wall-run-still-preview-a4c7cee32234f5cf6432d4d7354710ba.webp"
+    },
+    "/media/wall-run-still-preview-a4c7cee32234f5cf6432d4d7354710ba.webp": {
+      "sha256": "d2394704152f3b85c4c64652512a15a206402cacbf45af4ea31c5a303a4d7f00",
+      "kind": "image",
+      "width": 1600,
+      "height": 666
+    },
+    "/media/waveform-scythe-close-up-preview-6f73bf2a0b98fc7c8ef4fc5ccd8e99ac.webp": {
+      "sha256": "8797c5dcd9ef922a0d882d4261a23a0f09b2dad3e482c9fb04f4dec31ca22b75",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
+    "/media/waveform-scythe-front-preview-fc0ae1eab696dc3c29d0231ffc838279.webp": {
+      "sha256": "72028c3a6be287df08a55113e48960d4c882e29edb55293987a2a7d29096a814",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
+    "/media/waveform-scythe-model-preview-8058a0949c133b64362cc7bf2be095f7.webp": {
+      "sha256": "6b53563cce9890a42446b52b2795f38de2f614d2b43a360e5db6f975efa26763",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
+    "/media/waveform-scythe-perspective-preview-d5940fb9f98e5986b6de42b337646b44.webp": {
+      "sha256": "3bb9b14b4cabe35a9594396cd656ad572412fc8423e898865a08b40ea8ef1d4c",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
+    "/media/waveform-scythe-run-preview-c8f7052665598a33c434e62e46cd655f.mp4": {
+      "sha256": "047310b03b2a39c75b41ac0e7b69397d12935b496b8cb8ea918484c1f96eabdd",
+      "kind": "video",
+      "width": 1280,
+      "height": 532,
+      "duration": 7.8,
+      "poster": "/media/waveform-scythe-run-still-preview-f1d0591f89a2e97df65db0f75efe9489.webp"
+    },
+    "/media/waveform-scythe-run-still-preview-f1d0591f89a2e97df65db0f75efe9489.webp": {
+      "sha256": "cee02c255a77664197a21e0e6f0463d27638591524b1472f32128c0f8b9d50e7",
+      "kind": "image",
+      "width": 1600,
+      "height": 666
+    },
+    "/media/waveform-scythe-side-preview-d856d8521c4212d5d001ea38b9fec3b5.webp": {
+      "sha256": "6205fc73a76399fef30566fdd7319b8bd66bd988b4211a81dd84abd5d07f2868",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
+    "/media/weapon-switch-preview-24a298e567246c40b0b7a4ee3e0e46b1.mp4": {
+      "sha256": "82a73990d9be14ddafddd4e2b7ad4c977e4063f56d95493e020bbc785c64e943",
+      "kind": "video",
+      "width": 1280,
+      "height": 532,
+      "duration": 11.9,
+      "poster": "/media/weapon-switch-still-preview-7a7bb723f14910cf71c58fe5aa1fd4a1.webp"
+    },
+    "/media/weapon-switch-still-preview-7a7bb723f14910cf71c58fe5aa1fd4a1.webp": {
+      "sha256": "8914c15dc54b6d779dc44107702514264f6d67333b5cd3d2d6d3052fbece7ca2",
+      "kind": "image",
+      "width": 1600,
+      "height": 666
     },
     "/media/weapon1-preview-b9412a994186d81d3419793f76d7cba5.webp": {
       "sha256": "b9412a994186d81d3419793f76d7cba5e90d30d65d535080811c80b438b2a028",
