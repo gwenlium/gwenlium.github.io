@@ -274,6 +274,18 @@
       "width": 1600,
       "height": 1067
     },
+    "/media/pixi-back-preview-d49d15e229fb39c18c214d9c1f62671d.webp": {
+      "sha256": "5f5f9b22ed904f7296cac7e143d8fba1480c37e423b2910afdbdaaa52f071783",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
+    "/media/pixi-close-up-preview-328e634a3c5ff8e0ce55473192063eaf.webp": {
+      "sha256": "45f73fe5099eba673e79bb4ad79b7f75cbdb83ed4fd356d207f94954223de43a",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
     "/media/pixi-flying-preview-f3b93397b8a1589252871b7a67ddb1a7.mp4": {
       "sha256": "201c450ddf5d9a8294dcde14d03fbb2fbafb4f7780f2516016906801d558efb3",
       "kind": "video",
@@ -288,11 +300,29 @@
       "width": 1600,
       "height": 666
     },
+    "/media/pixi-front-preview-560ce46fbb8909075da2fe2cebc1bdea.webp": {
+      "sha256": "29ab3549e885ac5eb4a54f744914cc84b39f323230df20087b93d303e05f1c0e",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
     "/media/pixi-on-lyns-head-preview-bea140115b870e5b854101d98ab118d0.webp": {
       "sha256": "e736066aaa5c4242c61e580b7c66d5d2955131f203a81d6f57b221b20cb623d6",
       "kind": "image",
       "width": 1600,
       "height": 900
+    },
+    "/media/pixi-perspective-preview-670cd6532beb4def847331ac558ad7da.webp": {
+      "sha256": "a7118bdd55605fcd64fdf6a420c6452544cd9d747795b9c7f5a02c8a9f6f6e91",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
+    },
+    "/media/pixi-side-preview-d3c0802531fb8312dc7d7ff4bc609e0f.webp": {
+      "sha256": "4188442fd5d67d8a0a4f842783fc3071762d91eae7506c1dbeab67ff07682c06",
+      "kind": "image",
+      "width": 1600,
+      "height": 1600
     },
     "/media/pixi-sitting-preview-72df90673cdc5197ea999591d8513383.mp4": {
       "sha256": "4d8ca821b85f7ebceb20ffb519891d8b9c03bfd4a0015277a90c846bd3dc4f5f",
